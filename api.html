@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Droguería M&A</title>
+  <link rel="stylesheet" href="css/api.css">
+</head>
+<body>
+
+  <!-- ============================ LANDING ============================ -->
+  <div id="vista-landing" class="vista">
+    <header class="landing-nav">
+      <div class="marca">Droguería <span>M&amp;A</span></div>
+      <div class="landing-nav-acciones">
+        <button type="button" class="btn btn-ghost" data-ir="login">Entrar</button>
+        <button type="button" class="btn btn-primario" data-ir="registro">Registrarse</button>
+      </div>
+    </header>
+
+    <main class="hero">
+      <p class="eyebrow">Salud, confianza y servicio</p>
+      <h1>Bienvenidos a<br><span>Droguería M&amp;A</span></h1>
+      <p class="hero-texto">
+        Tu droguería de confianza, ahora también en línea. Consulta el catálogo,
+        realiza tus pedidos y gestiona tus PQRS desde un solo lugar.
+      </p>
+
+      <div class="hero-acciones">
+        <button type="button" class="btn btn-primario btn-grande" data-ir="login">Entrar a mi cuenta</button>
+        <button type="button" class="btn btn-borde btn-grande" data-ir="registro">Crear cuenta de cliente</button>
+      </div>
+
+      <div class="beneficios">
+        <article class="beneficio">
+          <div class="beneficio-icono">💊</div>
+          <h3>Catálogo claro</h3>
+          <p>Consulta productos, precios y disponibilidad en tiempo real.</p>
+        </article>
+        <article class="beneficio">
+          <div class="beneficio-icono">🛒</div>
+          <h3>Pedidos en línea</h3>
+          <p>Arma tu carrito y confirma tu pedido en pocos pasos.</p>
+        </article>
+        <article class="beneficio">
+          <div class="beneficio-icono">📩</div>
+          <h3>PQRS con seguimiento</h3>
+          <p>Envía peticiones, quejas, reclamos o sugerencias y revisa su estado.</p>
+        </article>
+      </div>
+    </main>
+  </div>
+
+  <!-- ============================ LOGIN / REGISTRO ============================ -->
+  <div id="vista-auth" class="vista oculto">
+    <div class="auth-caja">
+      <aside class="auth-lado">
+        <div>
+          <div class="marca marca-clara">Droguería <span>M&amp;A</span></div>
+          <p class="auth-lado-texto">
+            Un espacio seguro para clientes, farmacéuticos y proveedores.
+            Cada rol ve únicamente lo que necesita.
+          </p>
+        </div>
+        <ul class="auth-lista">
+          <li>Los clientes se registran aquí y pueden comprar.</li>
+          <li>Farmacéuticos y proveedores son creados por el administrador.</li>
+        </ul>
+      </aside>
+
+      <div class="auth-form">
+        <button type="button" class="volver" data-ir="landing">← Volver al inicio</button>
+
+        <div class="tabs">
+          <button type="button" id="tab-login" class="tab activo" data-tab="login">Entrar</button>
+          <button type="button" id="tab-registro" class="tab" data-tab="registro">Registrarme</button>
+        </div>
+
+        <form id="form-login" class="form-auth">
+          <h2>Iniciar sesión</h2>
+          <label class="campo">
+            <span>Correo electrónico</span>
+            <input type="email" id="login-email" autocomplete="email" required placeholder="correo@ejemplo.com">
+          </label>
+          <label class="campo">
+            <span>Contraseña</span>
+            <input type="password" id="login-password" autocomplete="current-password" required placeholder="Tu contraseña">
+          </label>
+          <button type="submit" class="btn btn-primario btn-ancho">Entrar</button>
+        </form>
+
+        <form id="form-registro" class="form-auth oculto">
+          <h2>Crear cuenta</h2>
+          <label class="campo">
+            <span>Nombre completo</span>
+            <input type="text" id="registro-nombre" autocomplete="name" required placeholder="Tu nombre">
+          </label>
+          <label class="campo">
+            <span>Correo electrónico</span>
+            <input type="email" id="registro-email" autocomplete="email" required placeholder="correo@ejemplo.com">
+          </label>
+          <label class="campo">
+            <span>Contraseña (mínimo 6 caracteres)</span>
+            <input type="password" id="registro-password" autocomplete="new-password" minlength="6" required placeholder="Crea una contraseña">
+          </label>
+          <button type="submit" class="btn btn-primario btn-ancho">Registrarme como cliente</button>
+          <p class="nota">
+            El registro público crea cuentas de <strong>cliente</strong>.
+            Los roles de farmacéutico y proveedor los asigna el administrador.
+          </p>
+        </form>
+
+        <p id="auth-msg" class="mensaje oculto"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================ APLICACIÓN ============================ -->
+  <div id="vista-app" class="vista oculto">
+    <header class="app-top">
+      <div class="marca" data-panel="inicio">Droguería <span>M&amp;A</span></div>
+      <div class="app-user">
+        <span class="chip" id="user-rol"></span>
+        <span class="app-user-nombre" id="user-nombre"></span>
+        <button type="button" class="btn btn-ghost" id="btn-salir">Salir</button>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <nav id="menu" class="menu" aria-label="Menú principal"></nav>
+      <main id="contenido" class="contenido"></main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast oculto" role="status" aria-live="polite"></div>
+
+  <script src="js/api.js"></script>
+</body>
+</html>
