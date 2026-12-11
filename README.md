@@ -19,20 +19,34 @@ proyecto **Droguería M&A**.
    npm install
    npm run dev
    ```
+2. Servir este front-end. **La forma más simple es con el Apache de XAMPP**,
+   que ya escucha en el puerto `8012` y sirve desde `C:\xampp\htdocs`.
+   Copia esta carpeta dentro de `htdocs` (por ejemplo
+   `C:\xampp\htdocs\drogueria-frontend`) y abre:
 
-2. Servir este front-end en el puerto `8012`:
+   ```text
+   http://localhost:8012/drogueria-frontend/api.html
+   ```
+
+   Si la carpeta está dentro de otra ruta de `htdocs`, la URL sigue esa ruta.
+   Ejemplo con este proyecto en `htdocs\back-end\5-TRIMESTRE\frontend`:
+
+   ```text
+   http://localhost:8012/back-end/5-TRIMESTRE/frontend/api.html
+   ```
+
+   Alternativa solo si el puerto `8012` está libre (Apache detenido):
 
    ```powershell
    php -S localhost:8012
    ```
 
-   O con Node:
+   En ese caso la URL sí sería`http://localhost:8012/api.html`.
+3. Con la API corriendo en `http://localhost:3001`, entrar con el usuario de prueba.
 
-   ```powershell
-   npx serve . -l 8012
-   ```
-
-3. Abrir: `http://localhost:8012/api.html`
+> Si abres `http://localhost:8012/api.html` y no carga, es porque Apache busca
+> `C:\xampp\htdocs\api.html`. Revisa la ruta de la URL: debe incluir la carpeta
+> donde está `api.html`.
 
 ## Usuario de prueba
 
