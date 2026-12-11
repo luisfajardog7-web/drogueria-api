@@ -43,10 +43,11 @@ mysql -u root -p < database/sistema_drogueria.sql
 
 O en phpMyAdmin: **Import** → `database/sistema_drogueria.sql` → **Go**.
 
-> En PowerShell 5.1 el operador `<` no funciona. Alternativa:
+> En PowerShell el operador `<` no funciona. Alternativa:
 > ```powershell
-> & "C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe" -u root -p -e "source database/sistema_drogueria.sql"
+> & "C:\xampp\mysql\bin\mysql.exe" -u root -p -e "source database/sistema_drogueria.sql"
 > ```
+> Ajusta la ruta del `mysql.exe` si tu MySQL/MariaDB está en otra carpeta.
 
 Credenciales del administrador de prueba:
 
@@ -645,6 +646,7 @@ ALTER TABLE pqrs
 
 Notas:
 
+- El script `database/sistema_drogueria.sql` **ya incluye** estos cambios; no hace falta ejecutar los `ALTER` por separado al importarlo.
 - `detalle_pedido.subtotal` es una columna `VIRTUAL GENERATED (cantidad * precio_unitario)`: **no se inserta**, la calcula MySQL.
 - `detalle_pedido` tiene llave foránea a `pedidos` con `ON DELETE CASCADE`.
 
