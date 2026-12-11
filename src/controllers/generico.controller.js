@@ -59,7 +59,8 @@ function crud(config) {
 
     if (!parcial) {
       for (const [c, v] of Object.entries(defectos)) {
-        if (datos[c] === undefined) datos[c] = v;
+        if (datos[c] !== undefined) continue;
+        datos[c] = typeof v === 'function' ? v() : v;
       }
       for (const c of obligatorios) {
         if (datos[c] === undefined || datos[c] === null || String(datos[c]).trim() === '') {

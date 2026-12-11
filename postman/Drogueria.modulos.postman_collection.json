@@ -88,6 +88,11 @@
                          "type":  "string"
                      },
                      {
+                         "key":  "proveedorId",
+                         "value":  "2",
+                         "type":  "string"
+                     },
+                     {
                          "key":  "passwordPrueba",
                          "value":  "123456",
                          "type":  "string"
@@ -1359,7 +1364,7 @@
                                                       "url":  "{{baseUrl}}/facturas",
                                                       "body":  {
                                                                    "mode":  "raw",
-                                                                   "raw":  "{\n  \"numero\": \"F-001\",\n  \"monto\": 120000,\n  \"estado\": \"pendiente\"\n}",
+                                                                   "raw":  "{\n  \"numero\": \"F-001\",\n  \"proveedor_id\": {{proveedorId}},\n  \"monto\": 120000,\n  \"estado\": \"pendiente\"\n}",
                                                                    "options":  {
                                                                                    "raw":  {
                                                                                                "language":  "json"
