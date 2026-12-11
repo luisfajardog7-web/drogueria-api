@@ -577,36 +577,28 @@ drogueria-api/
 
 ## 12. Front-end
 
-El front-end se entrega **separado del backend**: vive en la rama `frontend` de este mismo repositorio.
-La rama `main` contiene **solo el backend**; no se mezclan.
+La vista que consume esta API está en el proyecto frontend, en la rama `frontend`
+de este mismo repositorio (separada del backend).
 
-Para obtenerlo:
-
-```powershell
-git clone -b frontend https://github.com/luisfajardog7-web/drogueria-api.git drogueria-frontend
-```
-
-Contenido de la rama `frontend`:
+Ruta local actual:
 
 ```text
-api.html
-css/api.css
-js/api.js
-README.md
+C:\xampp\htdocs\back-end\5-TRIMESTRE\frontend\api.html
 ```
 
-Servirlo con el **Apache de XAMPP** (ya escucha en `8012` y sirve desde `C:\xampp\htdocs`).
-Copia la carpeta del frontend dentro de `htdocs` y abre la URL según su ruta, por ejemplo:
+URL con el Apache de XAMPP (puerto `8012`):
 
 ```text
 http://localhost:8012/back-end/5-TRIMESTRE/frontend/api.html
 ```
 
-> Si el puerto `8012` está libre (Apache detenido), también puedes usar
-> `php -S localhost:8012` dentro de la carpeta y abrir `http://localhost:8012/api.html`.
-> No ejecutes `php -S` con Apache encendido: el puerto estaría ocupado.
+Para obtenerlo desde GitHub:
 
-Con la API corriendo en `http://localhost:3001`.
+```powershell
+git clone -b frontend https://github.com/luisfajardog7-web/drogueria-api.git drogueria-frontend
+```
+
+Las instrucciones completas para ejecutarlo están en el `README.md` de la rama `frontend`.
 
 Características:
 
