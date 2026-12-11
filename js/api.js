@@ -406,7 +406,7 @@ const MODULOS = {
     ],
     campos: [
       { k: 'numero', l: 'Número de factura', req: true },
-      { k: 'proveedor_id', l: 'ID proveedor', t: 'number', step: '1' },
+      { k: 'proveedor_id', l: 'ID proveedor', t: 'number', step: '1', req: true },
       { k: 'fecha', l: 'Fecha', t: 'date' },
       { k: 'monto', l: 'Monto', t: 'number', step: '0.01', req: true },
       { k: 'estado', l: 'Estado', t: 'select', opciones: [['pendiente', 'Pendiente'], ['pagada', 'Pagada']] },
