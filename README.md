@@ -595,13 +595,18 @@ js/api.js
 README.md
 ```
 
-Servirlo en el puerto `8012` (el que espera el CORS del backend), desde la carpeta del frontend:
+Servirlo con el **Apache de XAMPP** (ya escucha en `8012` y sirve desde `C:\xampp\htdocs`).
+Copia la carpeta del frontend dentro de `htdocs` y abre la URL según su ruta, por ejemplo:
 
-```powershell
-php -S localhost:8012
+```text
+http://localhost:8012/back-end/5-TRIMESTRE/frontend/api.html
 ```
 
-Abrir: `http://localhost:8012/api.html` (con la API corriendo en `http://localhost:3001`).
+> Si el puerto `8012` está libre (Apache detenido), también puedes usar
+> `php -S localhost:8012` dentro de la carpeta y abrir `http://localhost:8012/api.html`.
+> No ejecutes `php -S` con Apache encendido: el puerto estaría ocupado.
+
+Con la API corriendo en `http://localhost:3001`.
 
 Características:
 
