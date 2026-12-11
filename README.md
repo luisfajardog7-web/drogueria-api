@@ -41,7 +41,7 @@ proyecto **Droguería M&A**.
    php -S localhost:8012
    ```
 
-   En ese caso la URL sí sería`http://localhost:8012/api.html`.
+   En ese caso la URL sí sería `http://localhost:8012/api.html`.
 3. Con la API corriendo en `http://localhost:3001`, entrar con el usuario de prueba.
 
 > Si abres `http://localhost:8012/api.html` y no carga, es porque Apache busca
