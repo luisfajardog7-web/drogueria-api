@@ -711,3 +711,12 @@ Sí se sube: `database/sistema_drogueria.sql` (estructura + datos de ejemplo, si
 - [X] Front-end por roles con landing, catálogo, carrito y PQRS.
 - [X] Colección Postman ampliada con roles, carrito y cancelación.
 - [X] `.env`, `node_modules` y base de datos fuera de Git.
+
+---
+
+## 17. Presentación
+
+La presentación del proyecto está en [`docs/presentacion.md`](docs/presentacion.md) y usa [Marp](https://marp.app/) (Markdown a PDF/PowerPoint).
+
+- **VS Code:** instala la extensión **Marp for VS Code**, abre `docs/presentacion.md` y usa **Export slide deck** para generar PDF o PPTX.
+- **CLI:** `npx @marp-team/marp-cli docs/presentacion.md -o docs/presentacion.pdf`
