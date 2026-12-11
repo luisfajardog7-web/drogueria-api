@@ -716,7 +716,7 @@ Sí se sube: `database/sistema_drogueria.sql` (estructura + datos de ejemplo, si
 
 ## 17. Presentación
 
-La presentación del proyecto está en [`docs/presentacion.md`](docs/presentacion.md) (fuente) y [`docs/presentacion.pdf`](docs/presentacion.pdf) (lista para exponer). Usa [Marp](https://marp.app/) (Markdown a PDF/PowerPoint).
+La presentación del proyecto está en [`docs/presentacion.md`](docs/presentacion.md) (fuente), [`docs/presentacion.pdf`](docs/presentacion.pdf) y [`docs/presentacion.pptx`](docs/presentacion.pptx) (listas para exponer). Usa [Marp](https://marp.app/) (Markdown a PDF/PowerPoint).
 
 - **VS Code:** instala la extensión **Marp for VS Code**, abre `docs/presentacion.md` y usa **Export slide deck** para generar PDF o PPTX.
 - **CLI:** `npx @marp-team/marp-cli docs/presentacion.md -o docs/presentacion.pdf`
