@@ -89,7 +89,7 @@ async function actualizar(req, res) {
     sets.push('password = ?'); vals.push(cifrar(password));
   }
   if (req.body.rol !== undefined) {
-    const rol = enumo('rol', ['administrador', 'farmaceutico', 'proveedor', 'cliente'])
+    const rol = enumo('rol', ['administrador', 'farmaceutico', 'proveedor', 'cliente'])(req.body.rol);
     if (esError(rol)) return res.status(400).json({ ok: false, message: rol.error });
     sets.push('rol = ?'); vals.push(rol);
   }
